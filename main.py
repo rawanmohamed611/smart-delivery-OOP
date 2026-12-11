@@ -11,7 +11,6 @@ class DeliveryAddress:
     def get_full_address(self):
         return str(self.building_number) + " " + self.street + ", " + self.city
 
-
 class Shipment:
     def __init__(self, tracking_code, description, weight, delivery_fee, destination):
         self.__tracking_code = tracking_code
@@ -187,8 +186,7 @@ class DeliveryCenter:
                 print("-" * 40)
 
 
-# بتقرا الداتا اللي مشتركة بين الـ 3 شحنات
-def read_common():
+def read_common():                  # بتقرا الداتا اللي مشتركة بين الـ 3 شحنات
     code = input("Tracking code: ")
     desc = input("Description: ")
     weight = int(input("Weight: "))
@@ -235,6 +233,7 @@ else:
     print("Shipment not found.")
 
 center.print_all_shipments()
+
 
 # copy demo
 print("\n--- Address copy demo ---")
