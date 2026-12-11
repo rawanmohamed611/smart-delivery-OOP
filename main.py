@@ -1,6 +1,5 @@
 import copy
 
-
 class DeliveryAddress:
     def __init__(self, city, street, building_number):
         if city.strip() == "" or street.strip() == "":
@@ -21,8 +20,8 @@ class Shipment:
         self.__set_delivery_fee(delivery_fee)
         self.set_destination(destination)
 
-    # getter بس يعني read-only
-    def get_tracking_code(self):
+ 
+    def get_tracking_code(self):        # getter بس يعني read-only
         return self.__tracking_code
 
     def get_description(self):
@@ -44,7 +43,7 @@ class Shipment:
     def get_delivery_fee(self):
         return self.__delivery_fee
 
-    # private setter
+
     def __set_delivery_fee(self, value):
         if value <= 0:
             raise ValueError("Delivery fee must be greater than 0")
@@ -65,7 +64,6 @@ class Shipment:
         if new_fee > 0:
             self.__set_delivery_fee(new_fee)
 
-    # الولاد بيعدلوا عليها
     def print_extra(self):
         pass
 
